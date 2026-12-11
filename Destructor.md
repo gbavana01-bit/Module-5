@@ -21,7 +21,7 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Name: Dineeesh A  
+Name: Dineesh A  
 Reg no: 26015651
 
 ```python
