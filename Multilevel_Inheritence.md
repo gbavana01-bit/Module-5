@@ -26,8 +26,8 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Name: Dineesh A  
-Reg no: 26015651
+Name: Bavana G  
+Reg no: 26018123
 
 ```python
 class Parent:
