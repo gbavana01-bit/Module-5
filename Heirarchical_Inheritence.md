@@ -31,8 +31,8 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Name: Dineesh A  
-Reg no: 26015651
+Name: Bavana G 
+Reg no: 26018123
 
 ```python
 class Details:
